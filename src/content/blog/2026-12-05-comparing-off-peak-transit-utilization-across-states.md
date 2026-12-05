@@ -8,6 +8,7 @@ draft: true
 tags:
   - gtfs
 ---
+Entering 2027, does it make sense to have inter-peak, off-peak, and weekend service frequencies operating at a fraction of network capacity?
 
 # Per Mode
 
