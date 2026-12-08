@@ -12,9 +12,11 @@ Entering 2027, does it make sense to have inter-peak, off-peak, and weekend serv
 
 # Comparing modes across states
 
-The rankings for number of trips on their train and bus networks are consistently #1 NSW, #2 VIC, and #3 WA. When it comes to trams, as expected no other city can compete: VIC runs \_x as many services as the other four states combined. 
+The amount of trips commenced per 30-minute interval was recorded within five states:
 
 ![image.png](/blog/images/image-59.png)
+
+The rankings for number of trips on their train and bus networks are consistently #1 NSW, #2 VIC, and #3 WA. When it comes to trams, as expected no other city can compete: VIC runs \_x as many services as the other four states combined.
 
 # Peak-Heavy
 
@@ -45,6 +47,8 @@ NSW is also the leader in span of service across all days of the week, followed 
 # Night Network
 
 # normalizing by service km?
+
+# Per State? nah
 
 # Methodology
 
