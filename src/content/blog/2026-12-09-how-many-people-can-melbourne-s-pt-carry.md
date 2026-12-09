@@ -38,12 +38,24 @@ This was done using ArcGIS Pro's GTFS to Public Transit Data Model and Calculate
 
 \[On weekends, lots of modes start later\]
 
+People need to be able to trust PT at all times of day. A route doesn't need to record the highest patronage at extreme hours, and Melbourne does a decent job at this on some routes yet not others. 
+
 # Weekend
 
 \[Compare network capacity across all modes with side by side for weekday vs sunday\]
 
 \[make point that more people travel on weekends than weekdays\]
 
+With the average bus route at less than half the frequency of their weekday timetable, patronage is the true tell of how useful a service is. Often this patronage productivity may increase slightly on weekends. This is a sign that the elasticity of patronage potential is high, as people that want to use the service cannot.
+
 # Night Network
 
 \[Frequencies are constant across modes except trams\]
+
+# Separating PT from other modes
+
+Both buses and trams are extremely high-capacity modes that should not be sharing the same right-of-way with single-occupant cars. 
+
+Part of making a service more attractive is simplifying it and increasing speeds. 
+
+15-minute bus frequencies, typical of the SmartBus network, aren't good enough to make a strong case for dedicated bus lanes. There are frequent corridors that exist on our network that do make a strong case.
