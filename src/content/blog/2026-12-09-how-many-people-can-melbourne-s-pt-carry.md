@@ -51,8 +51,6 @@ However, I don't believe transit at night should be the priority, as it will def
 
 ![FrequencyWeekendNight.jpg](/blog/images/FrequencyWeekendNight.jpg)
 
-# Separating PT from other modes
-
 # Mapping by Capacity
 
 # Which areas are underserviced?
