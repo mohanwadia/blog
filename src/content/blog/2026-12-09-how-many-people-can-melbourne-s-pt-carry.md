@@ -51,11 +51,13 @@ However, I don't believe transit at night should be the priority, as it will def
 
 ![CapacityWeekdayInterpeak.jpg](/blog/images/CapacityWeekdayInterpeak.jpg)
 
+![CapacitySundayMidday.jpg](/blog/images/CapacitySundayMidday-2.jpg)
+
 # Which areas are underserviced?
 
 To find out, I downloaded data from the ABS 2021 Census at a mesh-block level.
 
-![CapacityDensitySundayMidday.jpg](/blog/images/CapacityDensitySundayMidday-1.jpg)
+![CapacityDensitySundayMidday.jpg](/blog/images/CapacityDensitySundayMidday.jpg)
 
 # Conclusion
 
