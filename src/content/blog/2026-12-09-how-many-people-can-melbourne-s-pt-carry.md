@@ -62,5 +62,3 @@ To find out, I downloaded data from the ABS 2021 Census at a mesh-block level.
 # Conclusion
 
 Melbourne's train, tram, and bus networks each operate in different stratospheres in terms of capacity.
-
-Tram frequencies and larger vehicles
