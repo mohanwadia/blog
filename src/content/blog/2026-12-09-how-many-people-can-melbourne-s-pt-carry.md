@@ -43,7 +43,7 @@ The overall network capacity on weekends is significantly lower on weekends, yet
 
 With the average bus route at less than half the frequency of their weekday timetable, patronage is the true tell of how useful a service is. Often this patronage productivity may increase slightly on weekends, which is a sign that the elasticity of patronage potential is high, as people that want to use the service cannot.
 
-![FrequencySundayMidday.jpg](/blog/images/FrequencySundayMidday.jpg)
+![FrequencySundayMidday.jpg](/blog/images/FrequencySundayMidday-1.jpg)
 
 On a positive note, Melbourne operates a solid fleet of late-night public transport on Friday and Saturday nights. As the snapshot was taken from 1AM-4AM, some late trams scheduled that are not part of Night Network were included.
 
