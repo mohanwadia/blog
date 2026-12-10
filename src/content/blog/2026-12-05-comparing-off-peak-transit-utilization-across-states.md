@@ -4,7 +4,7 @@ pubDatetime: 2026-12-05
 modDatetime: 2026-12-05
 title: How peak-heavy is Public Transport in your state?
 featured: false
-draft: true
+draft: false
 tags:
   - gtfs
 ---
@@ -48,7 +48,7 @@ NSW is also the leader in span of service across all days of the week, followed 
 
 # normalizing by service km?
 
-# Per State? nah
+# Per State?
 
 # Methodology
 
