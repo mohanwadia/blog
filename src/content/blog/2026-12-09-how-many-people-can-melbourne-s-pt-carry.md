@@ -25,35 +25,33 @@ I counted the number of trips within seven distinct 3-hour periods across the sp
 
 This was done using ArcGIS Pro's GTFS to Public Transit Data Model and Calculate Transit Service Frequency, followed by dissolving the shape class to merge routes that share stop pairs.
 
-\[Weekday Midday Map\]
+![FrequencyWeekdayInterpeak.jpg](/blog/images/FrequencyWeekdayInterpeak-1.jpg)
 
-![FrequencyWeekdayInterpeak.jpg](/blog/images/FrequencyWeekdayInterpeak.jpg)
+On weekdays in peak periods, services particularly increase on train routes, while trams and buses are relatively constant. Hoddle Street is an exception, as it particularly comes to life in peak periods, however buses as a whole don't fill a peak-heavy CBD-focused purpose seen in other states. 
 
-On weekdays in peak periods, services particularly increase on train routes, while trams and buses are relatively constant. Hoddle Street is an exception, as it particularly comes to life in peak periods. 
+Both buses and trams are extremely high-capacity modes that should not be sharing the same right-of-way with single-occupant cars. Part of making a service more attractive is simplifying it and increasing speeds. While the SmartBus network's frequencies aren't good enough to amek a strong case for dedicated bus lanes, there are frequent corridors that exist on our network in the interpeak period too. 
 
 ![FrequencyWeekdayPMPeak.jpg](/blog/images/FrequencyWeekdayPMPeak.jpg)
 
-In the evenings between 7-10pm, frequencies drops significantly on some train routes and the majority of bus routes, while tram frequencies stay relatively constant:
+In the evenings between 7-10pm, frequencies drops significantly on some train routes and the majority of bus routes, while tram frequencies stay relatively constant.
+
+This is disappointing, as people need to be able to trust PT at all times of day. A route doesn't need to record the highest patronage at extreme hours, and Melbourne does a decent job at this on some routes yet not others. Some bus routes that finish early on weekdays disappear completely as seen above.
 
 ![FrequencyWeekdayEvening.jpg](/blog/images/FrequencyWeekdayEvening.jpg)
 
-This is disappointing, as people need to be able to trust PT at all times of day. A route doesn't need to record the highest patronage at extreme hours, and Melbourne does a decent job at this on some routes yet not others. Some bus routes that finish early on weekdays disappear completely as seen above. 
-
-On weekends, buses, trains, and trams all start later.
-
-The overall network capacity on weekends is significantly lower on weekends, yet more trips are done at a state level on Saturdays and Sundays. 
+The overall network capacity on weekends is significantly lower on weekends, yet more trips are done at a state level on Saturdays and Sundays. Most routes start later too. 
 
 With the average bus route at less than half the frequency of their weekday timetable, patronage is the true tell of how useful a service is. Often this patronage productivity may increase slightly on weekends, which is a sign that the elasticity of patronage potential is high, as people that want to use the service cannot.
 
-On a positive note, Melbourne operates a solid fleet of late-night public transport on Friday and Saturday nights. However, this should not be the priority, evident through some bus routes running at the same frequency during the day as the middle of the night such as Route 693. 
+![FrequencySundayMidday.jpg](/blog/images/FrequencySundayMidday.jpg)
+
+On a positive note, Melbourne operates a solid fleet of late-night public transport on Friday and Saturday nights. As the snapshot was taken from 1AM-4AM, some late trams scheduled that are not part of Night Network were included.
+
+However, I don't believe transit at night should be the priority, as it will definitively be low-utilized compared to adding services during the day. For example, Route 693 is extremely productive on weekends yet runs at the same frequency during the day as it does in the middle of the night. 
+
+![FrequencyWeekendNight.jpg](/blog/images/FrequencyWeekendNight.jpg)
 
 # Separating PT from other modes
-
-Both buses and trams are extremely high-capacity modes that should not be sharing the same right-of-way with single-occupant cars. 
-
-Part of making a service more attractive is simplifying it and increasing speeds. 
-
-15-minute bus frequencies, typical of the SmartBus network, aren't good enough to make a strong case for dedicated bus lanes. There are frequent corridors that exist on our network that do make a strong case. 
 
 # Mapping by Capacity
 
