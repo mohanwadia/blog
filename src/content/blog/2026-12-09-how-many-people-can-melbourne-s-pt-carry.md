@@ -8,7 +8,6 @@ draft: true
 tags:
   - gtfs
   - gis
-description: Mapping capacity rather than frequency
 ---
 Frequency maps are amazing.
 
@@ -27,6 +26,8 @@ I counted the number of trips within seven distinct 3-hour periods across the sp
 This was done using ArcGIS Pro's GTFS to Public Transit Data Model and Calculate Transit Service Frequency, followed by dissolving the shape class to merge routes that share stop pairs.
 
 \[Weekday Midday Map\]
+
+![FrequencyWeekdayInterpeak.jpg](/blog/images/FrequencyWeekdayInterpeak.jpg)
 
 # Peak Patterns
 
@@ -59,6 +60,8 @@ Both buses and trams are extremely high-capacity modes that should not be sharin
 Part of making a service more attractive is simplifying it and increasing speeds. 
 
 15-minute bus frequencies, typical of the SmartBus network, aren't good enough to make a strong case for dedicated bus lanes. There are frequent corridors that exist on our network that do make a strong case. 
+
+# Mapping by Capacity
 
 # Which areas are underserviced?
 
