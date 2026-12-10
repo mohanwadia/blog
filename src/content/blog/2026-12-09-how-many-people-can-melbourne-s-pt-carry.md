@@ -29,29 +29,23 @@ This was done using ArcGIS Pro's GTFS to Public Transit Data Model and Calculate
 
 ![FrequencyWeekdayInterpeak.jpg](/blog/images/FrequencyWeekdayInterpeak.jpg)
 
-# Peak Patterns
+On weekdays in peak periods, services particularly increase on train routes, while trams and buses are relatively constant. Hoddle Street is an exception, as it particularly comes to life in peak periods. 
 
-\[show how peak heavy each mode is\]
+![FrequencyWeekdayPMPeak.jpg](/blog/images/FrequencyWeekdayPMPeak.jpg)
 
-# Span
+In the evenings between 7-10pm, frequencies drops significantly on some train routes and the majority of bus routes, while tram frequencies stay relatively constant:
 
-\[make point that trams continue to serve people while buses and trains slow down\]
+![FrequencyWeekdayEvening.jpg](/blog/images/FrequencyWeekdayEvening.jpg)
 
-\[On weekends, lots of modes start later\]
+This is disappointing, as people need to be able to trust PT at all times of day. A route doesn't need to record the highest patronage at extreme hours, and Melbourne does a decent job at this on some routes yet not others. Some bus routes that finish early on weekdays disappear completely as seen above. 
 
-People need to be able to trust PT at all times of day. A route doesn't need to record the highest patronage at extreme hours, and Melbourne does a decent job at this on some routes yet not others. 
+On weekends, buses, trains, and trams all start later.
 
-During Night Network, 
+The overall network capacity on weekends is significantly lower on weekends, yet more trips are done at a state level on Saturdays and Sundays. 
 
-\[Night Network Map\]
+With the average bus route at less than half the frequency of their weekday timetable, patronage is the true tell of how useful a service is. Often this patronage productivity may increase slightly on weekends, which is a sign that the elasticity of patronage potential is high, as people that want to use the service cannot.
 
-# Weekend
-
-\[Compare network capacity across all modes with side by side for weekday vs sunday\]
-
-\[make point that more people travel on weekends than weekdays\]
-
-With the average bus route at less than half the frequency of their weekday timetable, patronage is the true tell of how useful a service is. Often this patronage productivity may increase slightly on weekends. This is a sign that the elasticity of patronage potential is high, as people that want to use the service cannot.
+On a positive note, Melbourne operates a solid fleet of late-night public transport on Friday and Saturday nights. However, this should not be the priority, evident through some bus routes running at the same frequency during the day as the middle of the night such as Route 693. 
 
 # Separating PT from other modes
 
