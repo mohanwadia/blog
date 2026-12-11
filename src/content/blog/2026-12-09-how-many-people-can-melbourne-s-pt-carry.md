@@ -58,13 +58,11 @@ However, I don't believe transit at night should be the priority, as it will def
 
 To find out, I downloaded data from the ABS 2021 Census at a mesh-block level.
 
-With the number of buses services [decreased by 52% on Sundays](https://mohanwadia.com/blog/posts/bus-reform/#:~:text=We%20see%20that%20the%20service%20distance%20dramatically%20decreases%20on%20Saturdays%20(%2D37.2%25)%20and%20Sundays%20(%2D52.0%25)) compared to weekdays, patronage share between PT modes falls 5.8 percentage points from 25.0% to 19.2%, the most of any PT mode. Meanwhile, trams increase 10.7 percentage points from 30.7% to 41.4% as their high frequencies allow for them to carry more recreational trips. 
+With the number of buses services [decreased by 52% on Sundays](https://mohanwadia.com/blog/posts/bus-reform/#:~:text=We%20see%20that%20the%20service%20distance%20dramatically%20decreases%20on%20Saturdays%20(%2D37.2%25)%20and%20Sundays%20(%2D52.0%25)) compared to weekdays, patronage share between PT modes falls 5.8 percentage points from [25.0% to 19.2% in 2025](https://opendata.transport.vic.gov.au/dataset/monthly-average-patronage-by-day-type-and-by-mode), the most of any PT mode. Meanwhile, trams increase 10.7 percentage points from [30.7% to 41.4% in 2025](https://opendata.transport.vic.gov.au/dataset/monthly-average-patronage-by-day-type-and-by-mode) as their high frequencies allow for them to carry more recreational trips. 
 
 ![FrequencyDensitySundayMidday.jpg](/blog/images/FrequencyDensitySundayMidday.jpg)
 
-We can also use a capacity map to help understand the difference in CBD-focused capacity compared to bus and tram routes operating at the same frequencies, as the average capacity of a six-car metropolitan train is equivalent to around two-dozen standard sized buses. 
-
-![CapacityDensitySundayMidday.jpg](/blog/images/CapacityDensitySundayMidday-2.jpg)
+We can also use a capacity map to help understand the difference in CBD-focused capacity compared to bus and tram routes operating at the same frequencies on weekdays, as the average capacity of a six-car metropolitan train is equivalent to around two-dozen standard sized buses. 
 
 # Conclusion
 
