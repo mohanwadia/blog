@@ -3,6 +3,7 @@ author: Mohan Wadia
 pubDatetime: 2026-12-09
 modDatetime: 2026-12-09
 title: How many people can Melbourne's PT carry?
+slug: capacity
 featured: false
 draft: false
 tags:
@@ -57,7 +58,9 @@ However, I don't believe transit at night should be the priority, as it will def
 
 To find out, I downloaded data from the ABS 2021 Census at a mesh-block level.
 
-![CapacityDensitySundayMidday.jpg](/blog/images/CapacityDensitySundayMidday.jpg)
+We can also use a capacity map to 
+
+![CapacityDensitySundayMidday.jpg](/blog/images/CapacityDensitySundayMidday-2.jpg)
 
 # Conclusion
 
