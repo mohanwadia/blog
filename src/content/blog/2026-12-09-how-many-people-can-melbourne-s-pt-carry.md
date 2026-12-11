@@ -64,6 +64,8 @@ With the number of buses services [decreased by 52% on Sundays](https://mohanwad
 
 We can also use a capacity map to help understand the difference in CBD-focused capacity compared to bus and tram routes operating at the same frequencies on weekdays, as the average capacity of a six-car metropolitan train is equivalent to around two-dozen standard sized buses. 
 
+![CapacityDensityWeekdayInterpeak.jpg](/blog/images/CapacityDensityWeekdayInterpeak.jpg)
+
 # Conclusion
 
 Melbourne's train, tram, and bus networks each operate in different stratospheres in terms of capacity.
