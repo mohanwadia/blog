@@ -52,13 +52,15 @@ However, I don't believe transit at night should be the priority, as it will def
 
 ![CapacityWeekdayInterpeak.jpg](/blog/images/CapacityWeekdayInterpeak.jpg)
 
-![CapacitySundayMidday.jpg](/blog/images/CapacitySundayMidday-2.jpg)
+![CapacitySundayMidday.jpg](/blog/images/CapacitySundayMidday-3.jpg)
 
 # Which areas are underserviced?
 
 To find out, I downloaded data from the ABS 2021 Census at a mesh-block level.
 
-We can also use a capacity map to 
+![FrequencyDensitySundayMidday.jpg](/blog/images/FrequencyDensitySundayMidday.jpg)
+
+We can also use a capacity map to help understand why the percentage of total PT patronage on trains on weekends is c
 
 ![CapacityDensitySundayMidday.jpg](/blog/images/CapacityDensitySundayMidday-2.jpg)
 
