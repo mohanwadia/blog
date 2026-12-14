@@ -41,7 +41,7 @@ This is disappointing, as people need to be able to trust PT at all times of day
 
 The overall network capacity on weekends is significantly lower on weekends, yet more trips are done at a state level on Saturdays and Sundays. Most routes start later too. 
 
-With the average bus route at less than half the frequency of their weekday timetable, patronage is the true tell of how useful a service is. Often this patronage productivity may increase slightly on weekends, which is a sign that the elasticity of patronage potential is high, as people that want to use the service cannot.
+With the average bus route at less than half the frequency of their weekday timetable, patronage is the true tell of how useful a service is. Often this patronage productivity may increase slightly on weekends, which is a sign that patronage potential is high, as people that want to use the service cannot.
 
 ![FrequencySundayMidday.jpg](/blog/images/FrequencySundayMidday-2.jpg)
 
