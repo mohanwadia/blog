@@ -39,7 +39,7 @@ This is disappointing, as people need to be able to trust PT at all times of day
 
 ![FrequencyWeekdayEvening.jpg](/blog/images/FrequencyWeekdayEvening-1.jpg)
 
-The overall network capacity on weekends is significantly lower on weekends, yet more trips are done at a state level on Saturdays and Sundays. Most routes start later too. 
+The overall network capacity on weekends is significantly lower on weekends, yet [more trips are done at a state level on Saturdays and Sundays.](https://mohanwadia.com/blog/posts/bus-reform/#:~:text=In%2Dfact%20more%20trips%20taken%20on%20the%20average%20weekend%20(17%20million)%20than%20weekday%20(16%20million).) Most routes across all modes start later too. 
 
 With the average bus route at less than half the frequency of their weekday timetable, patronage is the true tell of how useful a service is. Often this patronage productivity may increase slightly on weekends, which is a sign that patronage potential is high, as people that want to use the service cannot.
 
@@ -47,7 +47,7 @@ With the average bus route at less than half the frequency of their weekday time
 
 On a positive note, Melbourne operates a solid fleet of late-night public transport on Friday and Saturday nights. As the snapshot was taken from 1AM-4AM, some late trams scheduled that are not part of Night Network were included.
 
-However, I don't believe transit at night should be the priority, as it will definitively be low-utilized compared to adding services during the day. For example, Route 693 along Ferntree Gully Rd is extremely productive on weekends, yet runs at the same frequency during the day as it does in the middle of the night. 
+However, I don't believe transit at night should be the priority, as it will definitively be low-utilized compared to adding services during the day. For example, Route 693 along Ferntree Gully Rd is extremely productive on weekends, yet [runs at the same frequency](https://ptmapmelb.com/frequencyfinder/?route=693) during the day as it does in the middle of the night. 
 
 ![FrequencyWeekendNight.jpg](/blog/images/FrequencyWeekendNight-1.jpg)
 
@@ -59,7 +59,7 @@ The below map also allows us to factor in how SRL East will change the network. 
 
 ![CapacityWeekdayInterpeak.jpg](/blog/images/CapacityWeekdayInterpeak.jpg)
 
-On Sundays, many train and tram routes continue to operate at weekday frequencies. In comparison, our bus network is synonymous with slowing down and becoming an noncompetitive option for most people. 
+On Sundays, many train and tram routes continue to operate at close to inter peak weekday frequencies. In comparison, our bus network is synonymous with slowing down and becoming an noncompetitive option for most people. A handful of bus routes with unique coverage even disappear completely on Sundays. 
 
 ![CapacitySundayMidday.jpg](/blog/images/CapacitySundayMidday-3.jpg)
 
