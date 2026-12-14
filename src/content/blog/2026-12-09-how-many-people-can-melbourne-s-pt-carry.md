@@ -21,7 +21,7 @@ So where (and when) is Melbourne's public transport network built to actually mo
 
 # Counting Trips
 
-I counted the number of trips within seven distinct 3-hour periods across the span of a week.
+I counted the number of trips within seven distinct 3-hour periods across the span of a normal week in December 2026. 
 
 This was done using ArcGIS Pro's GTFS to Public Transit Data Model and Calculate Transit Service Frequency, followed by dissolving the shape class to merge routes that share stop pairs.
 
@@ -47,7 +47,7 @@ With the average bus route at less than half the frequency of their weekday time
 
 On a positive note, Melbourne operates a solid fleet of late-night public transport on Friday and Saturday nights. As the snapshot was taken from 1AM-4AM, some late trams scheduled that are not part of Night Network were included.
 
-However, I don't believe transit at night should be the priority, as it will definitively be low-utilized compared to adding services during the day. For example, Route 693 along Ferntree Gully Rd is extremely productive on weekends yet runs at the same frequency during the day as it does in the middle of the night. 
+However, I don't believe transit at night should be the priority, as it will definitively be low-utilized compared to adding services during the day. For example, Route 693 along Ferntree Gully Rd is extremely productive on weekends, yet runs at the same frequency during the day as it does in the middle of the night. 
 
 ![FrequencyWeekendNight.jpg](/blog/images/FrequencyWeekendNight-1.jpg)
 
