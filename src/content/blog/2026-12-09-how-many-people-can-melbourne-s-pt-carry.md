@@ -73,7 +73,7 @@ With the number of buses services [decreased by 52% on Sundays](https://mohanwad
 
 The local government area of Knox stands out with especially poor train frequencies and a complex, indirect, and infrequent bus service too. Further analysis could be done calculating the amount of service each LGA receives by calculating a service-kilometer per resident metric. 
 
-We can also use a capacity map to help understand the difference in CBD-focused capacity compared to bus and tram routes operating at the same frequencies on weekdays, as the average capacity of a six-car metropolitan train is equivalent to around two-dozen standard sized buses. 
+We can also use a capacity map to help understand the difference in CBD-focused capacity compared to bus and tram routes operating at the same frequencies on weekdays. The average capacity of a six-car metropolitan train can carry more people than some bus routes achieve all day. 
 
 ![CapacityDensityWeekdayInterpeak.jpg](/blog/images/CapacityDensityWeekdayInterpeak.jpg)
 
