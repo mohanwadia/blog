@@ -51,11 +51,13 @@ However, I don't believe transit at night should be the priority, as it will def
 
 # Mapping by Capacity
 
-Frequency is one of the most important characteristics in determining if a service is usable or not. 
+Frequency is one of the most important characteristics in determining if a service is usable or not, while capacity display the corridors where throughput are being prioritized. As an estimation, I set the average capacity per vehicle on each mode as 1200 for metropolitan trains, 300 for V-Line, 100 for trams, and 50 for buses, and mapped it out. 
+
+The below map also allows us to factor in how SRL East will change the network. For a second, imagine the route from Box Hill to Cheltenham in a thick blue marker, and compare the thickness to the service offered by buses. If we value the project revolutionizing the PT network as a whole, investigating the need for tram extensions and bus frequency improvements will be crucial to SRL's success.
 
 ![CapacityWeekdayInterpeak.jpg](/blog/images/CapacityWeekdayInterpeak.jpg)
 
-The above map also allows us to factor in how SRL East will change the network 
+On Sundays, many train and tram routes continue to operate at weekday frequencies. In comparison, our bus network is synonymous with slowing down and becoming an noncompetitive option for most people. 
 
 ![CapacitySundayMidday.jpg](/blog/images/CapacitySundayMidday-3.jpg)
 
@@ -73,10 +75,12 @@ We can also use a capacity map to help understand the difference in CBD-focused 
 
 ![CapacityDensityWeekdayInterpeak.jpg](/blog/images/CapacityDensityWeekdayInterpeak.jpg)
 
+While the Frankston line, Metro Tunnel core, and Sandringham line continue strong, many train lines suffer from up to 30-minute waits during the day. Buses are often tasked with filling in the gaps in the suburbs, and many do visit train stations, however timing bus-train connections continues to be an issue for many stations. 
+
 # Conclusion
 
 Melbourne's train, tram, and bus networks each operate in different stratospheres when it comes to capacity. 
 
 Bus services are easy and cheap to set-up, yet don't receive the frequencies necessary to move Melburnians in the same way that a train or light rail system can. 
 
-If we want our city to become less CBD-focused, PT needs to offer competitive ways to move between suburbs.
+If we want our city to become less downtown-oriented, PT needs to offer competitive ways to move between suburbs.
