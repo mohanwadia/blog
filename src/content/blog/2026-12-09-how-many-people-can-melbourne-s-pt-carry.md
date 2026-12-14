@@ -13,7 +13,7 @@ description: Mapping the frequency and capacity of Melbourne's public transport
 ---
 Melbourne's public transport is often judged by mode: trains and trams are good, while buses are bad. 
 
-Frequencies as a whole are often absent in advertising in Melbourne, so frequency maps are able to capture the usefulness of a service well at a snapshot in time. [ptmapmelb.com](https://ptmapmelb.com/) is an amazing example of this. 
+Frequencies as a whole are often absent from route communication in Melbourne, so frequency maps are able to capture the usefulness of a service well at a snapshot in time. [ptmapmelb.com](https://ptmapmelb.com/) is an amazing example of this. 
 
 However, one map cannot show how the network changes over the course of a week, or how many people the service can move. 
 
