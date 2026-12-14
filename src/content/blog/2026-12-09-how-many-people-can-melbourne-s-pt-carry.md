@@ -29,7 +29,7 @@ This was done using ArcGIS Pro's GTFS to Public Transit Data Model and Calculate
 
 On weekdays in peak periods, services particularly increase on train routes, while trams and buses are relatively constant. Hoddle Street is an exception, as it particularly comes to life in peak periods, however buses as a whole don't fill a peak-heavy CBD-focused purpose seen in other states. 
 
-Trams and high-quality bus routes are high-capacity modes that should not be sharing the same right-of-way with single-occupant cars. Part of making a service more attractive is simplifying it and increasing speeds. SmartBus routes often operate at 30-minute frequencies past 9pm and on weekends, not only decreasing the attractiveness of the sevice, but reducing the chance of the installation of dedicated bus lanes. 
+Trams and high-quality bus routes are high-capacity modes that should not be sharing the same right-of-way with single-occupant cars. Part of making a service more attractive is simplifying it and increasing speeds. SmartBus routes often operate at 30-minute frequencies past 9pm and on weekends, not only decreasing the attractiveness of the sevice, but reducing the chance of the installation of dedicated bus lanes. As some of the [most productive routes in Melbourne](https://mohanwadia.com/blog/posts/patronage-analysis/), reduced frequencies reduce trust in the bus network as a whole. 
 
 ![FrequencyWeekdayPMPeak.jpg](/blog/images/FrequencyWeekdayPMPeak-1.jpg)
 
