@@ -11,11 +11,13 @@ tags:
   - gis
 description: Mapping Melbourne's Public Transport
 ---
-Frequency maps are amazing. They give you a snapshot how useful a service is at a particular time of day. 
+Melbourne's public transport is often judged by mode: trains and trams are good, while buses are bad. 
 
-> "The most important factor that determines the usefulness of a public transport service is not whether it's a train, tram or bus but its timetable, route and stops." - Melbourne On Transit
+Frequencies as a whole are often absent in advertising in Melbourne, so frequency maps are able to capture the usefulness of a service well at a snapshot in time. 
 
-However, at a network level, it will never tell the full story.
+However, one map cannot show how the network changes over the course of a week, or how many people the service can move. 
+
+So where (and when) is Melbourne's public transport network built to actually move people?
 
 # Counting Trips
 
