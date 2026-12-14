@@ -9,7 +9,7 @@ draft: false
 tags:
   - gtfs
   - gis
-description: Mapping Melbourne's Public Transport
+description: Mapping the frequency and capacity of Melbourne's public transport
 ---
 Melbourne's public transport is often judged by mode: trains and trams are good, while buses are bad. 
 
