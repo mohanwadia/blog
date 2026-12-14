@@ -29,7 +29,7 @@ This was done using ArcGIS Pro's GTFS to Public Transit Data Model and Calculate
 
 On weekdays in peak periods, services particularly increase on train routes, while trams and buses are relatively constant. Hoddle Street is an exception, as it particularly comes to life in peak periods, however buses as a whole don't fill a peak-heavy CBD-focused purpose seen in other states. 
 
-Both buses and trams are extremely high-capacity modes that should not be sharing the same right-of-way with single-occupant cars. Part of making a service more attractive is simplifying it and increasing speeds. While the SmartBus network's frequencies aren't good enough to amek a strong case for dedicated bus lanes, there are frequent corridors that exist on our network in the interpeak period too. 
+Trams and high-quality bus routes are high-capacity modes that should not be sharing the same right-of-way with single-occupant cars. Part of making a service more attractive is simplifying it and increasing speeds. SmartBus routes often operate at 30-minute frequencies past 9pm and on weekends, not only decreasing the attractiveness of the sevice, but reducing the chance of the installation of dedicated bus lanes. 
 
 ![FrequencyWeekdayPMPeak.jpg](/blog/images/FrequencyWeekdayPMPeak-1.jpg)
 
@@ -67,7 +67,7 @@ On Sundays, many train and tram routes continue to operate at weekday frequencie
 
 To find out, I downloaded data from the ABS 2021 Census at a mesh-block level.
 
-With the number of buses services [decreased by 52% on Sundays](https://mohanwadia.com/blog/posts/bus-reform/#:~:text=We%20see%20that%20the%20service%20distance%20dramatically%20decreases%20on%20Saturdays%20(%2D37.2%25)%20and%20Sundays%20(%2D52.0%25)) compared to weekdays, patronage share between PT modes falls 5.8 percentage points from [25.0% to 19.2% in 2025](https://opendata.transport.vic.gov.au/dataset/monthly-average-patronage-by-day-type-and-by-mode), the most of any PT mode. Meanwhile, trams increase 10.7 percentage points from [30.7% to 41.4% in 2025](https://opendata.transport.vic.gov.au/dataset/monthly-average-patronage-by-day-type-and-by-mode) as their high frequencies allow for them to carry more recreational trips. 
+With the number of buses service-kilometers [decreased by 52% on Sundays](https://mohanwadia.com/blog/posts/bus-reform/#:~:text=We%20see%20that%20the%20service%20distance%20dramatically%20decreases%20on%20Saturdays%20(%2D37.2%25)%20and%20Sundays%20(%2D52.0%25)) compared to weekdays, patronage share between PT modes falls 5.8 percentage points from [25.0% to 19.2% in 2025](https://opendata.transport.vic.gov.au/dataset/monthly-average-patronage-by-day-type-and-by-mode), the most of any PT mode. Meanwhile, trams increase 10.7 percentage points from [30.7% to 41.4% in 2025](https://opendata.transport.vic.gov.au/dataset/monthly-average-patronage-by-day-type-and-by-mode) as their high frequencies allow for them to carry more recreational trips. 
 
 ![FrequencyDensitySundayMidday.jpg](/blog/images/FrequencyDensitySundayMidday.jpg)
 
