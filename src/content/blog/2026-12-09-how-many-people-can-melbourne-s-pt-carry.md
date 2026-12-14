@@ -9,6 +9,7 @@ draft: false
 tags:
   - gtfs
   - gis
+description: Mapping Melbourne's Public Transport
 ---
 Frequency maps are amazing. They give you a snapshot how useful a service is at a particular time of day. 
 
@@ -50,7 +51,11 @@ However, I don't believe transit at night should be the priority, as it will def
 
 # Mapping by Capacity
 
+Frequency is one of the most important characteristics in determining if a service is usable or not. 
+
 ![CapacityWeekdayInterpeak.jpg](/blog/images/CapacityWeekdayInterpeak.jpg)
+
+The above map also allows us to factor in how SRL East will change the network 
 
 ![CapacitySundayMidday.jpg](/blog/images/CapacitySundayMidday-3.jpg)
 
@@ -70,4 +75,8 @@ We can also use a capacity map to help understand the difference in CBD-focused 
 
 # Conclusion
 
-Melbourne's train, tram, and bus networks each operate in different stratospheres in terms of capacity.
+Melbourne's train, tram, and bus networks each operate in different stratospheres when it comes to capacity. 
+
+Bus services are easy and cheap to set-up, yet don't receive the frequencies necessary to move Melburnians in the same way that a train or light rail system can. 
+
+If we want our city to become less CBD-focused, PT needs to offer competitive ways to move between suburbs.
