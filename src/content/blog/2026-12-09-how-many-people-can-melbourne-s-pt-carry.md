@@ -47,7 +47,7 @@ With the average bus route at less than half the frequency of their weekday time
 
 On a positive note, Melbourne operates a solid fleet of late-night public transport on Friday and Saturday nights. As the snapshot was taken from 1AM-4AM, some late trams scheduled that are not part of Night Network were included.
 
-However, I don't believe transit at night should be the priority, as it will definitively be low-utilized compared to adding services during the day. For example, Route 693 is extremely productive on weekends yet runs at the same frequency during the day as it does in the middle of the night. 
+However, I don't believe transit at night should be the priority, as it will definitively be low-utilized compared to adding services during the day. For example, Route 693 along Ferntree Gully Rd is extremely productive on weekends yet runs at the same frequency during the day as it does in the middle of the night. 
 
 ![FrequencyWeekendNight.jpg](/blog/images/FrequencyWeekendNight-1.jpg)
 
