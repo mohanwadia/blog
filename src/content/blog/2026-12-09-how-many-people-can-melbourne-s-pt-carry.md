@@ -10,8 +10,8 @@ tags:
   - gtfs
   - gis
 description: >-
-  Mapping the frequency and capacity of Melbourne's public transport over the
-  course of a week.
+  When do Melbourne's Trains, Trams, and Buses have the Capacity to Move People,
+  and when do they fall short?
 ---
 Melbourne's public transport is often judged by mode: trains and trams are good, while buses are bad. 
 
