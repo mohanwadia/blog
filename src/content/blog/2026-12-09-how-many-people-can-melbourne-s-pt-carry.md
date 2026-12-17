@@ -10,8 +10,8 @@ tags:
   - gtfs
   - gis
 description: >-
-  When do Melbourne's Trains, Trams, and Buses have the frequency and capacity
-  to move people, and when do they fall short?
+  Where and when Melbourne’s trains, trams and buses have the frequency and
+  capacity to move people.
 ---
 Melbourne's public transport is often judged by mode: trains and trams are good, while buses are bad. 
 
