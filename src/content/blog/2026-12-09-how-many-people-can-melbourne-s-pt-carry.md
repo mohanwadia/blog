@@ -2,14 +2,16 @@
 author: Mohan Wadia
 pubDatetime: 2026-12-14
 modDatetime: 2026-12-14
-title: How many people can Melbourne's PT carry?
+title: Built to move? A Week of Melbourne’s PT
 slug: capacity
 featured: false
 draft: false
 tags:
   - gtfs
   - gis
-description: Mapping the frequency and capacity of Melbourne's public transport
+description: >-
+  Mapping the frequency and capacity of Melbourne's public transport over the
+  course of a week.
 ---
 Melbourne's public transport is often judged by mode: trains and trams are good, while buses are bad. 
 
