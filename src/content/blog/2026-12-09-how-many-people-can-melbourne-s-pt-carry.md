@@ -27,41 +27,43 @@ This was done using ArcGIS Pro's GTFS to Public Transit Data Model and Calculate
 
 ![FrequencyWeekdayInterpeak.jpg](/blog/images/FrequencyWeekdayInterpeak-2.jpg)
 
-On weekdays in peak periods, services particularly increase on train routes, while trams and buses are relatively constant. Hoddle Street is an exception, as it particularly comes to life in peak periods, however buses as a whole don't fill a peak-heavy CBD-focused purpose seen in other states. 
+Trams and high-quality bus routes are high-capacity modes that should not be sharing the same right-of-way with single-occupant cars. Part of making a service more attractive is simplifying it and increasing speeds, and this map helps to identify well-served corridors. 
 
-Trams and high-quality bus routes are high-capacity modes that should not be sharing the same right-of-way with single-occupant cars. Part of making a service more attractive is simplifying it and increasing speeds. SmartBus routes often operate at 30-minute frequencies past 9pm and on weekends, not only decreasing the attractiveness of the sevice, but reducing the chance of the installation of dedicated bus lanes. As some of the [most productive routes in Melbourne](https://mohanwadia.com/blog/posts/patronage-analysis/), reduced frequencies reduce trust in the bus network as a whole. 
+SmartBus routes often operate at 30-minute frequencies past 9pm and on weekends, not only decreasing the attractiveness of the sevice, but reducing the chance of the installation of dedicated bus lanes. As some of the [most productive routes in Melbourne](https://mohanwadia.com/blog/posts/patronage-analysis/), reduced frequencies reduce trust in the bus network as a whole. 
 
 ![FrequencyWeekdayPMPeak.jpg](/blog/images/FrequencyWeekdayPMPeak-1.jpg)
+
+On weekdays in peak periods, services particularly increase on train routes, while trams and buses are relatively constant. Hoddle Street is an exception, as it particularly comes to life in peak periods, however buses as a whole don't fill a peak-heavy CBD-focused purpose seen in other states.
+
+![FrequencyWeekdayEvening.jpg](/blog/images/FrequencyWeekdayEvening-1.jpg)
 
 In the evenings between 7-10pm, frequencies drops significantly on some train routes and the majority of bus routes, while tram frequencies stay relatively constant.
 
 This is disappointing, as people need to be able to trust PT at all times of day. A route doesn't need to record the highest patronage at extreme hours, and Melbourne does a decent job at this on some routes yet not others. Some bus routes that finish early on weekdays disappear completely as seen above.
 
-![FrequencyWeekdayEvening.jpg](/blog/images/FrequencyWeekdayEvening-1.jpg)
+![FrequencySundayMidday.jpg](/blog/images/FrequencySundayMidday-2.jpg)
 
-The overall network capacity on weekends is significantly lower on weekends, yet [more trips are done at a state level on Saturdays and Sundays.](https://mohanwadia.com/blog/posts/bus-reform/#:~:text=In%2Dfact%20more%20trips%20taken%20on%20the%20average%20weekend%20(17%20million)%20than%20weekday%20(16%20million).) Most routes across all modes start later too. 
+The overall network capacity on weekends is significantly lower on weekends, yet [more trips are done at a state level on Saturdays and Sundays.](https://mohanwadia.com/blog/posts/bus-reform/#:~:text=In%2Dfact%20more%20trips%20taken%20on%20the%20average%20weekend%20(17%20million)%20than%20weekday%20(16%20million).) Most routes across all modes start later too.
 
 With the average bus route at less than half the frequency of their weekday timetable, patronage is the true tell of how useful a service is. Often this patronage productivity may increase slightly on weekends, which is a sign that patronage potential is high, as people that want to use the service cannot.
 
-![FrequencySundayMidday.jpg](/blog/images/FrequencySundayMidday-2.jpg)
+![FrequencyWeekendNight.jpg](/blog/images/FrequencyWeekendNight-1.jpg)
 
 On a positive note, Melbourne operates a solid fleet of late-night public transport on Friday and Saturday nights. As the snapshot was taken from 1AM-4AM, some late trams scheduled that are not part of Night Network were included.
 
-However, I don't believe transit at night should be the priority, as it will definitively be low-utilized compared to adding services during the day. For example, Route 693 along Ferntree Gully Rd is extremely productive on weekends, yet [runs at the same frequency](https://ptmapmelb.com/frequencyfinder/?route=693) during the day as it does in the middle of the night. 
-
-![FrequencyWeekendNight.jpg](/blog/images/FrequencyWeekendNight-1.jpg)
+However, I don't believe transit at night should be the priority, as it will definitively be low-utilized compared to adding services during the day. For example, Route 693 along Ferntree Gully Rd is extremely productive on weekends, yet [runs at the same frequency](https://ptmapmelb.com/frequencyfinder/?route=693) during the day as it does in the middle of the night.
 
 # Mapping by Capacity
 
 Frequency is one of the most important characteristics in determining if a service is usable or not, while capacity display the corridors where throughput are being prioritized. As an estimation, I set the average capacity per vehicle on each mode as 1200 for metropolitan trains, 300 for V-Line, 100 for trams, and 50 for buses, and mapped it out. 
 
-The below map also allows us to factor in how SRL East will change the network. For a second, imagine the route from Box Hill to Cheltenham in a thick blue marker, and compare the thickness to the service offered by buses. If we value the project revolutionizing the PT network as a whole, investigating the need for tram extensions and bus frequency improvements will be crucial to SRL's success.
-
 ![CapacityWeekdayInterpeak.jpg](/blog/images/CapacityWeekdayInterpeak.jpg)
 
-On Sundays, many train and tram routes continue to operate at close to inter peak weekday frequencies. In comparison, our bus network is synonymous with slowing down and becoming an noncompetitive option for most people. A handful of bus routes with unique coverage even disappear completely on Sundays. 
+The above map also allows us to factor in how SRL East will change the network. For a second, imagine the route from Box Hill to Cheltenham in a thick blue marker, and compare the thickness to the service offered by buses. If we value the project revolutionizing the PT network as a whole, investigating the need for tram extensions and bus frequency improvements will be crucial to SRL's success.
 
 ![CapacitySundayMidday.jpg](/blog/images/CapacitySundayMidday-3.jpg)
+
+On Sundays, many train and tram routes continue to operate at close to inter peak weekday frequencies. In comparison, our bus network is synonymous with slowing down and becoming an noncompetitive option for most people. A handful of bus routes with unique coverage even disappear completely on Sundays.
 
 # Which areas are underserviced?
 
