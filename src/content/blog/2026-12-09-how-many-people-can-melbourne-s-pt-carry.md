@@ -67,17 +67,17 @@ On Sundays, many train and tram routes continue to operate at close to inter pea
 
 # Which areas are underserviced?
 
-To find out, I downloaded data from the ABS 2021 Census at a mesh-block level.
-
-With the number of buses service-kilometers [decreased by 52% on Sundays](https://mohanwadia.com/blog/posts/bus-reform/#:~:text=We%20see%20that%20the%20service%20distance%20dramatically%20decreases%20on%20Saturdays%20(%2D37.2%25)%20and%20Sundays%20(%2D52.0%25)) compared to weekdays, patronage share between PT modes falls 5.8 percentage points from [25.0% to 19.2% in 2025](https://opendata.transport.vic.gov.au/dataset/monthly-average-patronage-by-day-type-and-by-mode), the most of any PT mode. Meanwhile, trams increase 10.7 percentage points from [30.7% to 41.4% in 2025](https://opendata.transport.vic.gov.au/dataset/monthly-average-patronage-by-day-type-and-by-mode) as their high frequencies allow for them to carry more recreational trips. 
+To find out, I downloaded data from the ABS 2021 Census at a mesh-block level to add population density to the map below:
 
 ![FrequencyDensitySundayMidday.jpg](/blog/images/FrequencyDensitySundayMidday.jpg)
 
+Partially as a result of the number of bus service-kilometers [decreasing by 52% on Sundays](https://mohanwadia.com/blog/posts/bus-reform/#:~:text=We%20see%20that%20the%20service%20distance%20dramatically%20decreases%20on%20Saturdays%20(%2D37.2%25)%20and%20Sundays%20(%2D52.0%25)) compared to weekdays, patronage share between PT modes falls 5.8 percentage points from [25.0% to 19.2% in 2025](https://opendata.transport.vic.gov.au/dataset/monthly-average-patronage-by-day-type-and-by-mode), the most of any PT mode. Meanwhile, trams increase 10.7 percentage points from [30.7% to 41.4% in 2025](https://opendata.transport.vic.gov.au/dataset/monthly-average-patronage-by-day-type-and-by-mode) as their high frequencies allow for them to carry more recreational trips.
+
 The local government area of Knox stands out with especially poor train frequencies and a complex, indirect, and infrequent bus service too. Further analysis could be done calculating the amount of service each LGA receives by calculating a service-kilometer per resident metric. 
 
-We can also use a capacity map to help understand the difference in CBD-focused capacity compared to bus and tram routes operating at the same frequencies on weekdays. The average capacity of a six-car metropolitan train can carry more people than some bus routes achieve all day. 
-
 ![CapacityDensityWeekdayInterpeak.jpg](/blog/images/CapacityDensityWeekdayInterpeak.jpg)
+
+We can also use a capacity map to help understand the difference in CBD-focused capacity compared to bus and tram routes operating at the same frequencies on weekdays. The average capacity of a six-car metropolitan train can carry more people than some bus routes achieve all day.
 
 While the Frankston line, Metro Tunnel core, and Sandringham line continue strong, many train lines suffer from up to 30-minute waits during the day. Buses are often tasked with filling in the gaps in the suburbs, and many do visit train stations, however timing bus-train connections continues to be an issue for many stations. 
 
