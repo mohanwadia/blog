@@ -1,7 +1,7 @@
 ---
 author: Mohan Wadia
-pubDatetime: 2026-12-14
-modDatetime: 2026-12-14
+pubDatetime: 2026-12-17
+modDatetime: 2026-12-17
 title: Built to move? A Week of Melbourne’s PT
 slug: capacity
 featured: false
